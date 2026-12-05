@@ -7,11 +7,11 @@ canonical home of the proofs.
 
 ## Results
 
-- `BakerLinearForms.baker_linear_forms_in_logarithms`: **Baker's theorem** (Baker 1966). If
+- `BakerLinearForms.baker_linear_forms_in_logarithms`: **Baker's theorem** (Baker 1966–67). If
   `l₁, …, lₙ` are logarithms of algebraic numbers, linearly independent over `ℚ`, then `1, l₁, …,
   lₙ` are linearly independent over the algebraic numbers: `b₀ + b₁ l₁ + ⋯ + bₙ lₙ ≠ 0` for
-  algebraic `b₀, …, bₙ` not all zero. Source: Baker 1966; in the form of Waldschmidt 2000,
-  Theorem 1.6.
+  algebraic `b₀, …, bₙ` not all zero. Source: Baker 1966–67 (parts I and III; part III gives
+  the constant term `b₀`); in the form of Waldschmidt 2000, Theorem 1.6.
 - `BakerLinearForms.schneider_lang_cartesian`: **The criterion of Schneider–Lang for `ℂ^{d₀} ×
   (ℂ^×)^{d₁}`, `d₀ ≤ 1`** (Waldschmidt 2000, Corollary 4.2). Let `n = |ι|`, let `x₁, …, x_{d₁} ∈
   ℂⁿ` have algebraic coordinates and be linearly independent over `ℚ`, let `y₁, …, yₙ` be a basis

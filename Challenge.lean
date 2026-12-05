@@ -13,7 +13,7 @@ the same statement from the library under `Diaz/`.
 
 ## `BakerLinearForms.baker_linear_forms_in_logarithms`
 
-**Baker's theorem** (Baker 1966). If `l₁, …, lₙ` are logarithms of algebraic numbers, linearly
+**Baker's theorem** (Baker 1966–67). If `l₁, …, lₙ` are logarithms of algebraic numbers, linearly
 independent over `ℚ`, then `1, l₁, …, lₙ` are linearly independent over the algebraic numbers:
 `b₀ + b₁ l₁ + ⋯ + bₙ lₙ ≠ 0` for algebraic `b₀, …, bₙ` not all zero.
 
@@ -22,7 +22,8 @@ independent over `ℚ`, then `1, l₁, …, lₙ` are linearly independent over 
 * `LinearIndependent ℚ l` is Mathlib's linear independence over `ℚ`.
 * `b₀` and `b i` are algebraic over `ℚ` and not all zero (`hne`); the conclusion is `b₀ + ∑ i,
   b i * l i ≠ 0`.
-* Source: Baker 1966; in the form of Waldschmidt 2000, Theorem 1.6.
+* Source: Baker 1966–67 (parts I and III; part III gives the constant term `b₀`); in the form
+  of Waldschmidt 2000, Theorem 1.6.
 
 ## `BakerLinearForms.schneider_lang_cartesian`
 
@@ -45,9 +46,9 @@ are not all algebraic.
 
 namespace BakerLinearForms
 
-/-- **Baker's theorem** (Baker 1966). If `l₁, …, lₙ` are logarithms of algebraic numbers, linearly
-independent over `ℚ`, then `1, l₁, …, lₙ` are linearly independent over the algebraic numbers:
-`b₀ + b₁ l₁ + ⋯ + bₙ lₙ ≠ 0` for algebraic `b₀, …, bₙ` not all zero. -/
+/-- **Baker's theorem** (Baker 1966–67). If `l₁, …, lₙ` are logarithms of algebraic numbers,
+linearly independent over `ℚ`, then `1, l₁, …, lₙ` are linearly independent over the algebraic
+numbers: `b₀ + b₁ l₁ + ⋯ + bₙ lₙ ≠ 0` for algebraic `b₀, …, bₙ` not all zero. -/
 theorem baker_linear_forms_in_logarithms (n : ℕ) (l : Fin n → ℂ)
     (hl : LinearIndependent ℚ l) (hlalg : ∀ i, IsAlgebraic ℚ (Complex.exp (l i)))
     (b₀ : ℂ) (b : Fin n → ℂ) (hb₀ : IsAlgebraic ℚ b₀) (hb : ∀ i, IsAlgebraic ℚ (b i))
